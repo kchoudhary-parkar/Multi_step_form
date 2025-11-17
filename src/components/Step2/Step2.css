@@ -1,0 +1,82 @@
+.step-container {
+  padding: clamp(1rem, 3vw, 2rem);
+  background-color: white;
+}
+
+.step-header {
+  text-align: center;
+  margin-bottom: clamp(1rem, 2vw, 2rem);
+  padding-bottom: clamp(0.5rem, 1vw, 1rem);
+  border-bottom: 1px solid #f1f1f1;
+}
+
+.step-header h2 {
+  margin: 0 0 10px 0;
+  color: gray;
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  font-weight: bold;
+}
+
+.form-group {
+  margin-bottom: clamp(1rem, 2vw, 1.5rem);
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: clamp(0.9rem, 1vw, 1rem);
+  color: gray;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: clamp(0.6rem, 1vw, 0.8rem);
+  border: 1px solid gray;
+  border-radius: 8px;
+  font-size: clamp(0.9rem, 1vw, 1rem);
+  color: gray;
+  background-color: white;
+}
+
+.form-input:focus,
+.form-select:focus {
+  outline: none;
+  border-color: blue;
+  box-shadow: 0 0 5px rgba(102, 126, 234, 0.3);
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.5rem, 1vw, 0.8rem);
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: clamp(0.6rem, 1vw, 0.8rem);
+  border: 1px solid gray;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.radio-option:hover {
+  background-color: whitesmoke;
+}
+
+.radio-input {
+  margin-right: 12px;
+}
+
+.radio-label {
+  font-size: clamp(0.9rem, 1vw, 1rem);
+  color: gray;
+}
+
+.radio-option:has(.radio-input:checked) {
+  border-color: blue;
+  background-color: whitesmoke;
+}

@@ -1,0 +1,54 @@
+.navigation-buttons {
+  display: flex;
+  justify-content: center;
+  gap: clamp(0.8rem, 2vw, 1.5rem);
+  padding: clamp(1rem, 3vw, 2rem);
+  background-color: #f8f9fa;
+  border-radius: 0 0 15px 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: clamp(0.6rem, 1.5vw, 1rem) clamp(1rem, 2vw, 1.5rem);
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  min-width: 120px;
+  flex: 1 1 auto;
+  text-align: center;
+}
+
+.btn.back {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn.back:hover {
+  background-color: #5a6268;
+}
+
+.btn.next {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn.next:hover:not(:disabled) {
+  background: linear-gradient(135deg, #5a6fd8 0%, #6b4190 100%);
+}
+
+.btn.submit {
+  background-color: #28a745;
+  color: white;
+}
+
+.btn.submit:hover:not(:disabled) {
+  background-color: #218838;
+}
+
+.btn:disabled {
+  background-color: #e9ecef;
+  color: #adb5bd;
+  cursor: not-allowed;
+}

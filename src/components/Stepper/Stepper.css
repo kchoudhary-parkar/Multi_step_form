@@ -1,0 +1,35 @@
+.stepper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: clamp(0.8rem, 2vw, 1.5rem);
+  padding: clamp(1rem, 3vw, 2rem);
+  background-color: white;
+}
+
+.step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: clamp(0.6rem, 1vw, 1rem);
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: clamp(0.8rem, 1vw, 1rem);
+  background-color: white;
+  color: grey;
+}
+
+.step.active {
+  background: rgb(100, 100, 248);
+  color: white;
+}
+
+.step.completed {
+  background-color: lightgreen;
+  color: white;
+}
+
+.step.disabled {
+  background-color: white;
+  color: gray;
+}
